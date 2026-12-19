@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.15
+transformers>=4.50
+accelerate
+opencv-python
+pillow
+numpy
+scikit-learn
+joblib
