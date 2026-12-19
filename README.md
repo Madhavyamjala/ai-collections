@@ -101,7 +101,7 @@ frameworks/
 
 ## Contributing
 
-See [AGENTS.md](AGENTS.md) for the page template, folder rules and how to verify facts before adding a model or framework.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to get started and [AGENTS.md](AGENTS.md) for the page template, folder rules and how to verify facts before adding a model or framework.
 
 ## License
 

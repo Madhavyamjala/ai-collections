@@ -1,0 +1,43 @@
+name: New model or framework
+description: Suggest an open-source model or framework to add
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Model, Framework]
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Suggested category
+      description: e.g. Text / LLM, Video / Text-to-video, Multimodal / Vision-language
+  - type: input
+    id: weights
+    attributes:
+      label: Official weights link
+      description: Hugging Face or official repo. Write "none" if no weights are released.
+    validations:
+      required: true
+  - type: input
+    id: paper
+    attributes:
+      label: Paper link
+  - type: textarea
+    id: why
+    attributes:
+      label: Why add it?
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Contribution
+      options:
+        - label: I can open a pull request with the page (see CONTRIBUTING.md)

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution guide
+    url: https://github.com/Madhavyamjala/ai-collections/blob/main/CONTRIBUTING.md
+    about: Read this before opening a pull request.

@@ -1,0 +1,37 @@
+name: Recreation pipeline issue
+description: A problem with an unofficial pipeline in recreations/
+labels: [recreation]
+body:
+  - type: dropdown
+    id: recreation
+    attributes:
+      label: Recreation
+      options: [demamba, safeguard, tue-detector, other]
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options: [Install, Data preparation, Training, Single-video inference, Batch inference, test_smoke.py]
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error or unexpected result
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, GPU and VRAM, Python, torch and transformers versions.

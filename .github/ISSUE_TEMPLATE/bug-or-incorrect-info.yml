@@ -1,0 +1,36 @@
+name: Bug or incorrect information
+description: A broken link, wrong fact, or code example that does not work
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Path or link to the page, e.g. models/text/llm/llama-3.3.md
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Broken link
+        - Incorrect fact (date, parameters, license, citation)
+        - Hardware or speed figure looks wrong
+        - Code example fails
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you saw, what you expected, and a source that confirms the correct information.
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment (for code failures)
+      description: OS, GPU, Python, torch and transformers versions, and the full error.
+      render: text
